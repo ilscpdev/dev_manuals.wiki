@@ -1,5 +1,3 @@
-# Simple Docker Manual
-
 ## Docker 등장 배경
 - [Docker 기본부터 배포까지](https://blog.appleseed.dev/post/docker-from-basics-to-production/)
 
