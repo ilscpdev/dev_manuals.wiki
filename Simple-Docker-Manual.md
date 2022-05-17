@@ -95,11 +95,11 @@ services:
             dockerfile: Dockerfile
         container_name: "portal" # 컨테이너명
         
-		# 재시작 정책
-		# * unless-stopped
-		# - 컨테이너가 명시적으로 중지되거나 Docker가 다시 시작되는 경우를 제외하고 항상 재시작
-		restart: unless-stopped 
-		ports: # 포트 정보
+	# 재시작 정책
+	# * unless-stopped
+	# - 컨테이너가 명시적으로 중지되거나 Docker가 다시 시작되는 경우를 제외하고 항상 재시작
+	restart: unless-stopped 
+        ports: # 포트 정보
             - "3001:3001"
         volumes: # 컨테이너 내 데이터 보존
             - /app/node_modules
